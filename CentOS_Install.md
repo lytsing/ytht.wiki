@@ -1,0 +1,15 @@
+# CentOS 6.6安装YTHT代码指南
+
+> 注意：只能安装在 i386/i686 32bit机器上，x86-64无法安装。
+
+## 安装编译工具
+
+    yum install gcc automake gd-devel
+
+### vim 编辑器设置
+
+代码许多文件是 gbk编码的，vim　默认的编码方式是UTF-8,防止打开文件出现乱码，编辑　`~/.vimrc`，增加:
+
+    " for chinese character
+    let &termencoding=&encoding
+    set fileencodings=utf-8,gbk,ucs-bom,cp936
