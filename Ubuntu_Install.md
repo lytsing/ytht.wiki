@@ -1,6 +1,6 @@
 # Ubuntu 安装YTHT代码指南
 
-测试环境: Ubuntu 13.10/14.04.1 LTS
+测试环境: Ubuntu 13.10/14.04.1 LTS i686，暂不支持x86-64。
 
 ## ssh/telnent　主程序安装
 
