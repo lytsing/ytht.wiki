@@ -1,4 +1,4 @@
-# Ubuntu 13.10　安装 ytht指南
+# Ubuntu 13.10 安装 ytht指南
 
 
 ## ssh/telnent　主程序安装
@@ -6,6 +6,18 @@
 ### 新增 bbs　用户
 
     sudo useradd bbs
+
+### vim 编辑器设置
+
+每次敲入vim很麻烦，做一个简单一点的软链接,输入一个字母e，总比输入三个字母vim轻松。
+
+    sudo ln -s /usr/bin/vim /usr/bin/e
+
+代码许多文件是 gbk编码的，vim默认的编码方式是UTF-8,打开gbk文件会出现乱码，`e ~/.vimrc`，增加:
+
+    " for chinese character
+    let &termencoding=&encoding
+    set fileencodings=utf-8,gbk,ucs-bom,cp936
 
 ### 安装编译环境
 
@@ -60,7 +72,7 @@
 以 bbs 用户，回到 ytht bbs 的代码目录，编辑 site 目录下的 bbsconfig.sitename 文件，
 
     cd ythtsrc
-    vim site/bbsconfig.sitename
+    e site/bbsconfig.sitename
 修改以下几项内容，
 
     LAST_BBS_SQLDB=bbseva
