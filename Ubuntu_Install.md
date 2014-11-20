@@ -4,7 +4,7 @@
 
 ## ssh/telnent　主程序安装
 
-### 新增 bbs　用户
+### 新增 bbs用户
 
     sudo useradd bbs
 
@@ -37,12 +37,15 @@
     make
     sudo make install
 
+> tips: 运行`nproc`命令查看服务器的CPU个数n，如果 n > 1，make 的时候可以加上核数参数　`make -j n`，加快编译速度。
+
 ### 下载安装代码
 
     git clone https://github.com/lytsing/ytht.git ythtsrc
     cd ythtsrc
     ./makedist.sh
     ./configure
+    make && make install
 
 ./configure 可能会遇到这些问题：
 
