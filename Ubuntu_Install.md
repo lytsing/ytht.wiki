@@ -59,6 +59,8 @@
 
 ## Web 配置
 
+时过境迁，代码根目录下的`INSTALL.web`安装指南已经不再适用，需要更新到最新的操作系统版本。
+
 ### apache + mod_rewrite
 
 #### 安装 fcgi-2.2.2.tar.gz
