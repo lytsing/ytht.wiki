@@ -1,5 +1,6 @@
-# Ubuntu 13.10/14.04.1 LTS 安装 ytht代码指南
+# Ubuntu 安装YTHT代码指南
 
+测试环境: Ubuntu 13.10/14.04.1 LTS
 
 ## ssh/telnent　主程序安装
 
