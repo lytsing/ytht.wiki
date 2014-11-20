@@ -6,7 +6,9 @@
 
 ### 新增 bbs用户
 
-    sudo useradd bbs
+    sudo adduser bbs
+
+按提示填写一些信息，直接回车也行。
 
 ### vim 编辑器设置
 
