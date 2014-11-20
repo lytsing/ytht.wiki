@@ -48,10 +48,13 @@
     git clone https://github.com/lytsing/ytht.git bbssrc
     cd bbssrc
     ./makedist.sh
-    ./configure
+    cp site/bbsconfig.sample site/bbsconfig.mybbs
+    # 修改站名、域名、IP等参数，
+    e site/bbsconfig.mybbs
+    ./configure --with-site=mybbs
     make && make install
 
-./configure 可能会遇到这些问题：
+`./configure` 可能会遇到这些问题：
 
     checking for forkpty... no
     checking for forkpty in -lutil... no
