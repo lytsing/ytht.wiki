@@ -1,4 +1,4 @@
-# Ubuntu 13.10 安装 ytht指南
+# Ubuntu 13.10 安装 ytht代码指南
 
 
 ## ssh/telnent　主程序安装
