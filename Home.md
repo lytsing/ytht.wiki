@@ -1,16 +1,21 @@
 # Ubuntu 13.10　安装 ytht指南
 
+
 ## ssh/telnent　主程序安装
 
 ### 新增 bbs　用户
 
     sudo useradd bbs
 
-### 安装依赖包
+### 安装编译环境
 
-    sudo apt-get install libgd-dev automake
+    sudo apt-get install  automake git gcc g++
 
-#### libghthash
+### 安装图形库 gd
+
+    sudo apt-get install libgd-dev
+
+### libghthash
 
     wget http://www.ipd.bth.se/ska/sim_home/filer/libghthash-0.6.2.tar.gz
     tar zxvf libghthash-0.6.2.tar.gz
@@ -19,7 +24,23 @@
     make
     sudo make install
 
-### 设置 mysql和文章评价
+### 下载安装代码
+
+    git clone https://github.com/lytsing/ytht.git ythtsrc
+    cd ythtsrc
+    ./makedist.sh
+    ./configure
+
+./configure 可能会遇到这些问题：
+
+checking for forkpty... no
+checking for forkpty in -lutil... no
+configure: error: You don't have forkpty
+
+看情况，是在x86-64装的，目前不支持。
+
+
+## 设置 mysql和文章评价
 
     apt-get install mysql-server libmysqlclient15-dev
 
@@ -55,4 +76,3 @@
     ~/bin/bbsevad
 
 这时重新登录 bbs 就可以对文章进行评价了。
-
