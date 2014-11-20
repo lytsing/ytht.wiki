@@ -30,7 +30,7 @@
 
 ### libghthash
 
-    mkdir /tmp/libghthash && cd /tmp/libghthash 
+    mkdir /tmp/libghthash && cd /tmp/libghthash
     wget http://www.ipd.bth.se/ska/sim_home/filer/libghthash-0.6.2.tar.gz
     tar zxvf libghthash-0.6.2.tar.gz
     cd libghthash-0.6.2/
@@ -56,6 +56,32 @@
 
 看情况，是在x86-64装的，目前不支持。
 
+
+## Web 配置
+
+### apache + mod_rewrite
+
+#### 安装 fcgi-2.2.2.tar.gz
+
+    mkdir /tmp/fcgi && cd /tmp/fcgi 
+    wget https://raw.githubusercontent.com/deepurple/bbssrc/master/trunk/software/fcgi-2.2.2.tar.gz
+    tar zxvf fcgi-2.2.2.tar.gz
+    cd fcgi-2.2.2/
+    ./configure
+    make
+    sudo make install
+
+#### 安装 apache
+
+    sudo apt-get install apache2
+    sudo a2enmod rewrite
+    cd /etc/apache2
+    # 修改成实际的用户和用户组
+    sudo e envvars 
+    cd /etc/apache2/sites-available
+    #修改相应的目录和添加 rewrite 规则
+    sudo e default 
+    sudo /etc/init.d/apache2 restart
 
 ## 设置 mysql和文章评价
 
