@@ -44,8 +44,9 @@
 
 ### 下载安装代码
 
-    git clone https://github.com/lytsing/ytht.git ythtsrc
-    cd ythtsrc
+    cd ~/
+    git clone https://github.com/lytsing/ytht.git bbssrc
+    cd bbssrc
     ./makedist.sh
     ./configure
     make && make install
