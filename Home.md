@@ -33,9 +33,9 @@
 
 ./configure 可能会遇到这些问题：
 
-checking for forkpty... no
-checking for forkpty in -lutil... no
-configure: error: You don't have forkpty
+    checking for forkpty... no
+    checking for forkpty in -lutil... no
+    configure: error: You don't have forkpty
 
 看情况，是在x86-64装的，目前不支持。
 
