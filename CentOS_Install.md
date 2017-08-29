@@ -5,6 +5,7 @@
 ## 安装编译工具
 
     yum install gcc automake gd-devel
+    yum install git telnet gdb httpd
 
 ### vim 编辑器设置
 
