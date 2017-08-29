@@ -33,7 +33,7 @@
 ### libghthash
 
     mkdir /tmp/libghthash && cd /tmp/libghthash
-    wget http://www.ipd.bth.se/ska/sim_home/filer/libghthash-0.6.2.tar.gz
+    wget http://www.bth.se/people/ska/sim_home/filer/libghthash-0.6.2.tar.gz
     tar zxvf libghthash-0.6.2.tar.gz
     cd libghthash-0.6.2/
     ./configure
