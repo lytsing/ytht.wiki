@@ -28,9 +28,12 @@ RewriteRule  ^/$        /cgi-bin/www [PT]
 </VirtualHost>
 ```
 
-其他地方对应路径也要修改：
+其他地方用户与路径也要相应修改：
 
 ```
+User bbs
+Group bbs
+
 DocumentRoot "/home/bbs/httpd/html/"
 
 <Directory "/home/bbs/httpd/html">
