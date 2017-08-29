@@ -14,3 +14,29 @@
     " for chinese character
     let &termencoding=&encoding
     set fileencodings=utf-8,gbk,ucs-bom,cp936
+
+### Apache 配置
+编辑 `/etc/httpd/conf/httpd.conf`，末尾加入:
+
+```
+NameVirtualHost *
+<VirtualHost *>
+RewriteEngine on
+RewriteRule ^/Ytht.Net(.*)/bbschat(.*) /cgi-bin/www/bbschat [PT]
+RewriteRule ^/Ytht.Net(.*)$ /cgi-bin/www [PT]
+RewriteRule  ^/$        /cgi-bin/www [PT]
+</VirtualHost>
+```
+
+其他地方对应路径也要修改：
+
+```
+DocumentRoot "/home/bbs/httpd/html/"
+
+<Directory "/home/bbs/httpd/html">
+...
+</Directory>
+
+ScriptAlias /cgi-bin/ "/home/bbs/httpd/html/cgi-bin/"
+
+```
