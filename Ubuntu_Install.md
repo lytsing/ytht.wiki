@@ -1,10 +1,10 @@
-# Ubuntu 安装YTHT代码指南
+# Ubuntu 安装 YTHT 代码指南
 
-测试环境: Ubuntu 13.10/14.04.1 LTS i686，暂不支持x86-64。
+测试环境: Ubuntu 13.10/14.04.1 LTS i686，暂不支持 x86-64。
 
 ## ssh/telnent　主程序安装
 
-### 新增 bbs用户
+### 新增 bbs 用户
 
     sudo adduser bbs
 
@@ -12,11 +12,11 @@
 
 ### vim 编辑器设置
 
-每次敲入vim很麻烦，做一个简单一点的软链接,输入一个字母e，总比输入三个字母vim轻松。
+每次敲入vim很麻烦，做一个简单一点的软链接，输入一个字母`e`，总比输入三个字母`vim`轻松。
 
     sudo ln -s /usr/bin/vim /usr/bin/e
 
-代码许多文件是 gbk编码的，vim默认的编码方式是UTF-8,打开gbk文件会出现乱码，`e ~/.vimrc`，增加:
+代码许多文件是 gbk 编码的，vim 默认的编码方式是 UTF-8, 打开 gbk 文件会出现乱码，`e ~/.vimrc`，增加:
 
     " for chinese character
     let &termencoding=&encoding
@@ -40,7 +40,7 @@
     make
     sudo make install
 
-> tips: 运行`nproc`命令查看服务器的CPU个数n，如果 n > 1，make 的时候可以加上核数参数　`make -j n`，加快编译速度。
+> tips: 运行`nproc`命令查看服务器的 CPU 个数 n，如果 n > 1，make 的时候可以加上核数参数　`make -j n`，加快编译速度。
 
 ### 下载安装代码
 
@@ -60,7 +60,7 @@
     checking for forkpty in -lutil... no
     configure: error: You don't have forkpty
 
-看情况，是在x86-64装的，目前不支持。
+看情况，是在 x86-64 装的，目前不支持。
 
 
 ## Web 配置
